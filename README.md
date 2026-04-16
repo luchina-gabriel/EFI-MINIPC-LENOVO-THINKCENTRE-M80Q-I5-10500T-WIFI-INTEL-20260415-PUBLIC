@@ -1,5 +1,7 @@
 # Hackintosh, Lenovo ThinkCentre M80q, Intel Core i5-10500T, 2x8Gb DDR4 3200Mhz, Intel(R) UHD Graphics 630 and Intel(R) Wi-Fi 6 AX201
 
+<img width="1988" height="1186" alt="Stats - Overview" src="https://github.com/user-attachments/assets/75a34ff1-7525-4854-acd2-686f0f19388c" />
+
 # Basic Information
 
 **macOS**: macOS Tahoe (26.4.1)
